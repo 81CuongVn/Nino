@@ -32,7 +32,7 @@ dependencies {
     // BOMs
     api(platform("org.jetbrains.kotlinx:kotlinx-serialization-bom:1.13.0"))
     api(platform("org.jetbrains.kotlinx:kotlinx-coroutines-bom:1.11.0"))
-    api(platform("org.jetbrains.exposed:exposed-bom:1.6.1"))
+    api(platform("org.jetbrains.exposed:exposed-bom:1.6.2"))
     api(platform("io.ktor:ktor-bom:3.6.2"))
 
     // kotlinx.coroutines
